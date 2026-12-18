@@ -1,0 +1,17 @@
+{
+  "name": "reb-construction-epc-subcontract",
+  "displayName": "Soạn thảo Hợp đồng tổng thầu EPC và hợp đồng thầu phụ thi công",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-construction-epc-subcontract",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Hợp đồng tổng thầu EPC và hợp đồng thầu phụ thi công - và rà soát Hợp đồng tổng thầu Thiết kế - Cung cấp thiết bị - Thi công (EPC) và Hợp đồng thầu | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-construction-epc-subcontract cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-construction-epc-subcontract"
+  ]
+}
